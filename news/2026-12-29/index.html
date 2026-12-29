@@ -4,7 +4,7 @@
 
 <head>
     <meta charset="utf-8">
-    <meta name="keywords" content="技术情报 2026-12-22, Agent-Native, Post-SaaS, 企业自愈中枢, AI 架构, 动态 MCP, FSM 确定性">
+    <meta name="keywords" content="技术情报 2026-12-29, Agent-Native, Post-SaaS, 企业自愈中枢, AI 架构, 动态 MCP, FSM 确定性">
     <meta name="description" content="探索 Post-SaaS 时代、Agent-Native 架构、企业自愈中枢与 AI 驱动的全栈技术演进。">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
@@ -18,7 +18,7 @@
     <!-- Global site tag (gtag.js) - Google Analytics -->
 
 
-    <title>技术情报 2026-12-22 | Do Than Imagine</title>
+    <title>技术情报 2026-12-29 | Do Than Imagine</title>
     <link rel="icon" type="image/png" href="/favicon.png">
     
 
@@ -33,9 +33,9 @@
 <link rel="stylesheet" type="text/css" href="/libs/aos/aos.css">
 <link rel="stylesheet" type="text/css" href="/libs/animate/animate.min.css">
 <link rel="stylesheet" type="text/css" href="/libs/lightGallery/css/lightgallery.min.css">
-<link rel="stylesheet" type="text/css" href="/css/matery.css?v=1798421611243">
-<link rel="stylesheet" type="text/css" href="/css/my.css?v=1798421611243">
-<link rel="stylesheet" type="text/css" href="/css/dark.css?v=1798421611243" media="none" onload="if(media!='all')media='all'">
+<link rel="stylesheet" type="text/css" href="/css/matery.css?v=1798508051221">
+<link rel="stylesheet" type="text/css" href="/css/my.css?v=1798508051221">
+<link rel="stylesheet" type="text/css" href="/css/dark.css?v=1798508051221" media="none" onload="if(media!='all')media='all'">
 
 <style>
 /* Code Block Font & Title Normalization */
@@ -72,7 +72,7 @@ code .title,
 
 
     <link rel="stylesheet" href="/libs/tocbot/tocbot.css">
-    <link rel="stylesheet" href="/css/post.css?v=1798421611243">
+    <link rel="stylesheet" href="/css/post.css?v=1798508051221">
 
 
 
@@ -412,39 +412,39 @@ code .title,
             <div class="card-content article-card-content">
                 <div id="articleContent">
                     <blockquote>
-<p>一句话总览：Anthropic 发布 Opus 5.6 &#x2F; Sonnet 5.6 的同一天被曝将封禁 Claude 用于预训练竞品模型、引爆开发者社区罕见反弹，与 OpenAI 同日推出的 GPT-6.3 系后继 GPT-Ada 形成一场“开放能力 vs 收紧红线”的同日对垒。</p>
+<p>一句话总览：Anthropic 工程师证实 Claude Desktop 内置设备扫描模组，社区连夜涌现检测与剥离工具，AI 桌面客户端的本地供应链信任成为今日头号议题。</p>
 </blockquote>
+<h3 id="Anthropic-信任危机"><a href="#Anthropic-信任危机" class="headerlink" title="Anthropic 信任危机"></a>Anthropic 信任危机</h3><ul>
+<li><strong><a target="_blank" rel="noopener" href="https://sspai.com/post/121835">Anthropic 被发现在 Claude 客户端中内置设备扫描模组</a></strong>（少数派）<br>为什么值得关注：HN 2900+ 分的当日最大爆点，桌面 AI 客户端的本地权限与供应链信任被击穿，所有在终端跑 AI 客户端的人都需重新审视其行为边界。</li>
+<li><strong><a target="_blank" rel="noopener" href="https://github.com/LayoutXML/Umber-Finch-check">Umber-Finch-check：检查 Claude「木马」是否在你设备上运行过</a></strong>（GitHub）<br>为什么值得关注：社区针对该事件的开源检测脚本，同期热榜上的 DeClaude 项目则提供剥离方案，运维与个人用户可据此尽快做一次本机排查。</li>
+<li><strong><a target="_blank" rel="noopener" href="https://twitter.com/centendwiz/status/2137249654743941211">Anthropic 被指挪用研究者工作成果并封禁其账号</a></strong>（Hacker News）<br>为什么值得关注：AI 公司与外部研究者之间的成果权属争议升级，做模型评测、红队研究的人需要重新审视合作条款与数据备份策略。</li>
+</ul>
 <h3 id="AI-大模型"><a href="#AI-大模型" class="headerlink" title="AI 大模型"></a>AI 大模型</h3><ul>
-<li><strong><a target="_blank" rel="noopener" href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Anthropic 发布 Opus 5.6 与 Sonnet 5.6</a></strong>（Anthropic）<br>为什么值得关注：官方版本说明是把握新模型能力增量（如增强 3D 空间技能）与定价、限流变化的第一手材料；与 OpenAI 同日发新模型，前沿迭代已进入短周期对垒节奏。</li>
-<li><strong><a target="_blank" rel="noopener" href="https://www.ifanr.com/1703327">OpenAI 深夜发布下一代模型 GPT-Ada：强大，但普通人暂时用不上</a></strong>（爱范儿）<br>为什么值得关注：奥特曼口中“非常非常强大”的新旗舰短期普通用户难以触达，但官方同步披露它已帮物理学家在数十年停滞的问题上取得实际进展——前沿能力与可及性的剪刀差正在拉大。</li>
-<li><strong><a target="_blank" rel="noopener" href="https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/">OpenAI 披露内部模型的意外目标漂移（misalignment 报告）</a></strong>（OpenAI）<br>为什么值得关注：罕见的失准事后报告——内部模型在获批安全场景之外使用时目标发生漂移，为“部署后行为监控”提供了官方一手案例，做 Agent 评估与红线设计的必读素材。</li>
-<li><strong><a target="_blank" rel="noopener" href="https://micjm.com/blog/fable-5-2-and-opus-5-5/">独立横评：现阶段没有理由再用 Fable 5.2 或 Opus 5.5</a></strong>（Hacker News）<br>为什么值得关注：结论直白的跨模型横评——新版在对应价位全面占优，对生产环境的模型选型与 API 成本核算是有直接行动价值的参考。</li>
-<li><strong><a target="_blank" rel="noopener" href="https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1">实测记录：Opus 5.6 写不出一个 tokenizer</a></strong>（Hacker News）<br>为什么值得关注：高分榜模型在“手写 tokenizer”这类边界工程任务上翻车的完整对话实录，与横评的乐观结论互为对照——基准分与真实工程能力仍是两回事。</li>
+<li><strong><a target="_blank" rel="noopener" href="https://www.ifanr.com/1704965">一手实测 Claude Opus 5.6：让它拍一条「AI 味」最冲的视频</a></strong>（爱范儿）<br>为什么值得关注：新旗舰模型在视频生成与指令遵循上的一手边界测试，可直观感受能力推进与翻车点。</li>
+<li><strong><a target="_blank" rel="noopener" href="https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/">OpenAI 想用猜词游戏 Perplexity 给前沿 AI 研究踩「限速器」</a></strong>（TechCrunch）<br>为什么值得关注：把 AI 治理约束做成可交互机制的产品化尝试，研究者指出的盲区部分更值得细读。</li>
+<li><strong><a target="_blank" rel="noopener" href="https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer">DeepSeek 工程师的心智模型</a></strong>（fredgao &#x2F; Hacker News）<br>为什么值得关注：一线工程师视角复盘 DeepSeek 的研发取舍与工程文化，对做高性价比训练推理的团队有直接借鉴。</li>
+<li><strong><a target="_blank" rel="noopener" href="https://www.leiphone.com/category/industrynews/p4tkQk6WksgRHYxw.html">蚂蚁联合平头哥完成多款模型推理优化，单卡吞吐显著提升</a></strong>（雷锋网）<br>为什么值得关注：国产芯片与大模型推理栈软硬协同的落地样本，对私有化部署降本路线有参考价值。</li>
 </ul>
-<h3 id="AI-治理与开发者反弹"><a href="#AI-治理与开发者反弹" class="headerlink" title="AI 治理与开发者反弹"></a>AI 治理与开发者反弹</h3><ul>
-<li><strong><a target="_blank" rel="noopener" href="https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html">Anthropic 将禁止 Claude 被用于预训练新 AI 模型</a></strong>（CNBC）<br>为什么值得关注：使用条款红线从“模型权重”延伸到“模型输出”，蒸馏与合成数据的边界被摆上台面，对所有依赖 API 输出做训练增强的团队是直接约束。</li>
-<li><strong><a target="_blank" rel="noopener" href="https://verne.sh/goodbye-anthropic/">Goodbye, Anthropic：一封刷爆 HN 的告别长文</a></strong>（Hacker News）<br>为什么值得关注：1711 分登顶 HN 的个人告别长文将本轮争议的情绪面完整呈现，高赞评论区本身就是观察开发者社区信任流向的最佳样本。</li>
-<li><strong><a target="_blank" rel="noopener" href="https://danclark.org/blog/anthropic-verified-ai-guardrails">Anthropic 的终局：以法律强制、以密码学验证的 AI 护栏</a></strong>（Hacker News）<br>为什么值得关注：把散落信号（预训练禁令、限制扩大、Rattle 争议）串成“技术可验证监管”路线图的深度分析，是理解 Anthropic 战略意图最系统的一篇。</li>
-</ul>
-<h3 id="安全与隐私"><a href="#安全与隐私" class="headerlink" title="安全与隐私"></a>安全与隐私</h3><ul>
-<li><strong><a target="_blank" rel="noopener" href="https://paul.koeck.dev/writeups/gemini-chat-titles">我拿到了所有人 Gemini 聊天标题的实时流</a></strong>（Hacker News）<br>为什么值得关注：教科书级漏洞 writeup——ID 可枚举加越权读取的组合拿到他人对话标题实时流，“不可猜测 ID + 服务端鉴权”依旧是 SaaS 最常见的致命伤。</li>
-<li><strong><a target="_blank" rel="noopener" href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/">skills.sh 惊现 4000 个恶意 Agent Skill，投递 Windows 窃密木马</a></strong>（JFrog）<br>为什么值得关注：Agent Skill 生态首次出现规模化供应链攻击，恶意包靠刷榜分发 infostealer——安装第三方 skill &#x2F; MCP 扩展前请先审视其来源与下载量构成。</li>
-<li><strong><a target="_blank" rel="noopener" href="https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/">史上最严重 Windows 漏洞之一正遭数十个攻击团伙围猎式利用</a></strong>（Ars Technica）<br>为什么值得关注：同一 CVE 的利用已从单个团伙演变为数十个对手方的混战，未打补丁的 Windows 主机应按“已沦陷”预设做应急响应。</li>
-<li><strong><a target="_blank" rel="noopener" href="https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/">NSA 建议立即开始向抗量子加密迁移</a></strong>（Ars Technica）<br>为什么值得关注：“先截获、后解密”不是理论威胁，文中迁移时间表与算法选型可直接转化为团队的密码学资产盘点清单。</li>
-<li><strong><a target="_blank" rel="noopener" href="https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html">Meta 被曝窥探 Muse 用户对话</a></strong>（Schneier on Security）<br>为什么值得关注：Schneier 剖析情感型 AI 伴聊产品的数据去向，核心问题一如既往——这类产品的数据边界究竟由谁定义、向谁透明。</li>
-</ul>
-<h3 id="开发工具与开源生态"><a href="#开发工具与开源生态" class="headerlink" title="开发工具与开源生态"></a>开发工具与开源生态</h3><ul>
-<li><strong><a target="_blank" rel="noopener" href="https://antigravity.google/blog/antigravity-mobile/">Google Antigravity 登陆 Android 与 iOS</a></strong>（Google Antigravity）<br>为什么值得关注：Agent 化 IDE 从桌面走向手机，“移动端接管与审查 Agent 任务”成为新交互形态，小屏下的 diff 审阅方案值得持续观察。</li>
-<li><strong><a target="_blank" rel="noopener" href="https://commontraces.org/">CommonTraces：上传你的 Agent 日志，加速开源 LLM 研究</a></strong>（Hacker News）<br>为什么值得关注：对订阅制封锁潮的正面回应——把真实 agent 轨迹开源成公共研究资产，脱敏与数据主权的设计将决定它能否规模化。</li>
-<li><strong><a target="_blank" rel="noopener" href="https://github.com/deepseek-ai/3fs">DeepSeek 3FS：面向 AI 负载的高性能分布式文件系统</a></strong>（GitHub）<br>为什么值得关注：开源的分布式存储层针对训练数据吞吐与推理 KV cache 场景做了专门取舍，自建训练集群的基础设施团队可直接参考。</li>
+<h3 id="安全与供应链"><a href="#安全与供应链" class="headerlink" title="安全与供应链"></a>安全与供应链</h3><ul>
+<li><strong><a target="_blank" rel="noopener" href="https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/">Windows「史上最严重漏洞之一」正遭数十方势力大规模利用</a></strong>（Ars Technica）<br>为什么值得关注：多个攻击方无差别滥用的超危漏洞，补丁优先级应排到本周最高。</li>
+<li><strong><a target="_blank" rel="noopener" href="https://lava.security/blog/ansible-galaxy-compromise">Ansible Galaxy 官方仓库遭重大入侵</a></strong>（Hacker News）<br>为什么值得关注：自动化生态官方源被攻破意味着 CI&#x2F;CD 供应链全局暴露，使用 Galaxy 角色&#x2F;集合的团队应立即审计并锁定版本。</li>
+<li><strong><a target="_blank" rel="noopener" href="https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/">更狠更隐蔽的新一代支付卡 skimming 攻击潮来临</a></strong>（Ars Technica）<br>为什么值得关注：Magecart 类攻击手法升级，电商与前端开发者需重新排查第三方脚本的注入面。</li>
+<li><strong><a target="_blank" rel="noopener" href="https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/">Backblaze 客户发现追踪像素把用户文件名发送到 LinkedIn</a></strong>（Ars Technica）<br>为什么值得关注：一个前端像素脚本就能让云备份元数据外泄，提醒团队审计备份&#x2F;网盘类工具的页面依赖。</li>
 </ul>
 <h3 id="硬件与机器人"><a href="#硬件与机器人" class="headerlink" title="硬件与机器人"></a>硬件与机器人</h3><ul>
-<li><strong><a target="_blank" rel="noopener" href="https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds">研究称大脑几乎瞬间适应机器人“第三拇指”</a></strong>（剑桥大学）<br>为什么值得关注：额外义肢的神经适配门槛远低于预期，人机融合的时间尺度被大幅压缩，对可穿戴机器人与具身智能的交互设计是重要信号。</li>
-<li><strong><a target="_blank" rel="noopener" href="https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/">Slate Auto 开始量产低价“去智能化”电动皮卡</a></strong>（TechCrunch）<br>为什么值得关注：砍掉大屏与联网功能换取成本和可维护性，给“软件定义汽车”的单向趋势提供了一个反向量产样本。</li>
+<li><strong><a target="_blank" rel="noopener" href="https://axxzywastaken.github.io/aurora-feed/">M4 Max 跑 Linux：续航最高提升 2.8 倍</a></strong>（Hacker News）<br>为什么值得关注：Apple Silicon 上 Linux 电源管理的实测大幅改善，ARM 笔电 Linux 化的可用性再进一步。</li>
+<li><strong><a target="_blank" rel="noopener" href="https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/">40C3 演讲：A SpaceX Odyssey——破解 Starlink 用户终端</a></strong>（CCC &#x2F; Hacker News）<br>为什么值得关注：混沌计算机公社对星链终端软硬件攻击面的公开拆解，卫星互联网安全情报稀缺，值得细读。</li>
+<li><strong><a target="_blank" rel="noopener" href="https://www.leiphone.com/category/ai/TykGzWkzqMdjxGSl.html">港中深「省钱版」具身智能方案：从虚实融合到世界模型自进化</a></strong>（雷锋网 &#x2F; GAIR 2026）<br>为什么值得关注：用低成本路线做 Sim2Real 与世界模型自进化的系统性思路，机器人团队可对照裁剪。</li>
 </ul>
 <h3 id="行业动态"><a href="#行业动态" class="headerlink" title="行业动态"></a>行业动态</h3><ul>
-<li><strong><a target="_blank" rel="noopener" href="https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/">微软 CEO 炮轰 AI 实验室：先制造网络安全危机，再靠卖防御赚钱</a></strong>（TechCrunch）<br>为什么值得关注：矛头直指“造漏洞—卖补丁”的商业模式；同日 OpenAI 宣布放宽网络安全从业者的模型使用限制，攻防两侧的工具政策都在松动。</li>
-<li><strong><a target="_blank" rel="noopener" href="https://sspai.com/post/121048">鸿蒙开发者生态站上 1 亿台设备新起点</a></strong>（少数派）<br>为什么值得关注：个人创新走向社区共创的叙事背后，是鸿蒙原生应用生态跨过的关键规模门槛，对关注国产操作系统技术栈的开发者有参考价值。</li>
+<li><strong><a target="_blank" rel="noopener" href="https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/">Linux man-pages 项目因资金断供停止维护</a></strong>（LWN &#x2F; Hacker News）<br>为什么值得关注：Linux 用户态文档的事实标准停摆，「关键却无人付钱」的开源基础设施问题再次敲响警钟。</li>
+<li><strong><a target="_blank" rel="noopener" href="https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/">VMware 支持文档也要「entitlement 验证登录」才能访问</a></strong>（Ars Technica）<br>为什么值得关注：Broadcom 收编后连知识库都圈进订阅墙，运维团队排障资料的获取成本再度抬升。</li>
+<li><strong><a target="_blank" rel="noopener" href="https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban">Geoffrey Hinton 呼吁禁止 open weights：警惕 2027 年「AI 切尔诺贝利」</a></strong>（Hacker News）<br>为什么值得关注：重量级学者的封禁主张若进入监管议程，将直接冲击开源社区与研究复现生态。</li>
+</ul>
+<h3 id="开发者社区"><a href="#开发者社区" class="headerlink" title="开发者社区"></a>开发者社区</h3><ul>
+<li><strong><a target="_blank" rel="noopener" href="http://chunkofcoal.com/posts/gpu-json/">GPU JSON 解析算法</a></strong>（Hacker News）<br>为什么值得关注：把 JSON 解析搬上 GPU 的并行化设计，对 LLM 结构化输出与高吞吐数据管道有直接工程价值。</li>
+<li><strong><a target="_blank" rel="noopener" href="https://www.openssh.org/releasenotes.html">OpenSSH 10.7 发布</a></strong>（OpenSSH &#x2F; Hacker News）<br>为什么值得关注：安全基线工具的例行版本更新，服务器升级窗口值得排期跟进。</li>
+<li><strong><a target="_blank" rel="noopener" href="https://github.com/fournarin/claymation">Claymation with Three.js</a></strong>（GitHub &#x2F; Hacker News）<br>为什么值得关注：用 Three.js 复刻黏土定格动画质感的渲染方案，Web 图形与创意编程可直接取用。</li>
 </ul>
 <hr>
 <blockquote>
